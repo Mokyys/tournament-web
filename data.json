@@ -6,7 +6,12 @@
    "username": "DataReaper_ru",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {
+    "standoff2": {
+     "level": 10,
+     "elo": null
+    }
+   }
   }
  },
  "tournaments": []
