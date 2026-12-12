@@ -14,5 +14,18 @@
    }
   }
  },
- "tournaments": []
+ "tournaments": [
+  {
+   "id": 1,
+   "game": "standoff2",
+   "title": "Reaper Cub",
+   "date": "2026-12-20 20:00",
+   "fee": 35,
+   "prize": "500",
+   "slots": 20,
+   "status": "open",
+   "format": "5v5",
+   "players": []
+  }
+ ]
 }
