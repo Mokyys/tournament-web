@@ -1,5 +1,24 @@
 {
  "users": {
+  "5260631209": {
+   "id": 5260631209,
+   "name": "sleepy Gurmanov",
+   "username": "Gurmanov_attack",
+   "team": null,
+   "pastTeams": [],
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "gifts": [],
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
+  },
   "5314619217": {
    "id": 5314619217,
    "name": "Данте @stopvamp #DataReaper Intelligence",
