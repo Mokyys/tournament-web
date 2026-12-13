@@ -21,6 +21,12 @@
    },
    "gifts": [
     {
+     "id": 5,
+     "kind": "algorithm_gold",
+     "num": 5,
+     "pinned": false
+    },
+    {
      "id": 2,
      "kind": "plush_pepe",
      "num": 2,
