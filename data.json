@@ -104,6 +104,12 @@
    },
    "gifts": [
     {
+     "id": 6,
+     "kind": "intelligence_cup",
+     "num": 6,
+     "pinned": false
+    },
+    {
      "id": 4,
      "kind": "algorithm_gold",
      "num": 4,
