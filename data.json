@@ -11,7 +11,14 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
-   "gifts": [],
+   "gifts": [
+    {
+     "id": 7,
+     "kind": "plush_pepe",
+     "num": 7,
+     "pinned": false
+    }
+   ],
    "bal": {
     "rub": 0,
     "stars": 0,
