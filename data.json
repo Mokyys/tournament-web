@@ -6,7 +6,12 @@
    "username": "nydke",
    "team": null,
    "pastTeams": [],
-   "stats": {},
+   "stats": {
+    "standoff2": {
+     "level": 4,
+     "elo": null
+    }
+   },
    "verified": true,
    "admin": false,
    "lastSpin": 1797132567,
