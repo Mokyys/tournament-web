@@ -68,10 +68,13 @@
    },
    "verified": true,
    "admin": true,
-   "lastSpin": 0,
-   "lastPrize": null,
+   "lastSpin": 1797132544,
+   "lastPrize": {
+    "type": "rub",
+    "amount": 1
+   },
    "bal": {
-    "rub": 0,
+    "rub": 1,
     "stars": 0,
     "gold": 0
    },
