@@ -13,6 +13,12 @@
    "lastPrize": null,
    "gifts": [
     {
+     "id": 8,
+     "kind": "plush_pepe",
+     "num": 8,
+     "pinned": false
+    },
+    {
      "id": 7,
      "kind": "plush_pepe",
      "num": 7,
