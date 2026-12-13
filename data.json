@@ -19,7 +19,14 @@
     "type": "rub",
     "amount": 1
    },
-   "gifts": [],
+   "gifts": [
+    {
+     "id": 2,
+     "kind": "plush_pepe",
+     "num": 2,
+     "pinned": false
+    }
+   ],
    "bal": {
     "rub": 1,
     "stars": 0,
