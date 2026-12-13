@@ -19,6 +19,7 @@
     "type": "rub",
     "amount": 1
    },
+   "gifts": [],
    "bal": {
     "rub": 1,
     "stars": 0,
@@ -39,6 +40,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -60,6 +62,7 @@
     "type": "stars",
     "amount": 1
    },
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 1,
@@ -86,6 +89,7 @@
     "type": "rub",
     "amount": 1
    },
+   "gifts": [],
    "bal": {
     "rub": 1,
     "stars": 0,
@@ -106,6 +110,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -124,6 +129,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -142,6 +148,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -160,6 +167,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -178,6 +186,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -196,6 +205,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -214,6 +224,7 @@
    "admin": false,
    "lastSpin": 0,
    "lastPrize": null,
+   "gifts": [],
    "bal": {
     "rub": 0,
     "stars": 0,
@@ -266,6 +277,15 @@
  "meta": {
   "bot": "TurikDataBot",
   "minWithdraw": 200,
+  "gifts": {
+   "intelligence_cup": "Intelligence Cup",
+   "mighty_arm": "Mighty Arm",
+   "algorithm_gold": "Algorithm Cup (Gold)",
+   "algorithm_silver": "Algorithm Cup (Silver)",
+   "plush_pepe": "Plush Pepe"
+  },
+  "relay": "drf835cdde32001dea3fee7809",
+  "relayUrl": "https://ntfy.sh",
   "roulette": {
    "hours": 24,
    "prizes": [
@@ -284,6 +304,10 @@
     {
      "type": "gold",
      "amount": 4
+    },
+    {
+     "type": "gift",
+     "amount": "plush_pepe"
     }
    ]
   }
