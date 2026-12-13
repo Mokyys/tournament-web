@@ -98,6 +98,12 @@
    },
    "gifts": [
     {
+     "id": 3,
+     "kind": "mighty_arm",
+     "num": 3,
+     "pinned": false
+    },
+    {
      "id": 1,
      "kind": "plush_pepe",
      "num": 1,
