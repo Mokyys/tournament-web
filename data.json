@@ -98,6 +98,12 @@
    },
    "gifts": [
     {
+     "id": 4,
+     "kind": "algorithm_gold",
+     "num": 4,
+     "pinned": false
+    },
+    {
      "id": 3,
      "kind": "mighty_arm",
      "num": 3,
