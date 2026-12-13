@@ -6,7 +6,17 @@
    "username": "nydke",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "5524803078": {
    "id": 5524803078,
@@ -14,7 +24,17 @@
    "username": "GxRxNT",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "5708649139": {
    "id": 5708649139,
@@ -22,7 +42,17 @@
    "username": "Patsa228",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "7340922523": {
    "id": 7340922523,
@@ -35,7 +65,17 @@
      "level": 9,
      "elo": null
     }
-   }
+   },
+   "verified": true,
+   "admin": true,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "7920935713": {
    "id": 7920935713,
@@ -43,7 +83,17 @@
    "username": "Ndykeq",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "7928643065": {
    "id": 7928643065,
@@ -51,7 +101,17 @@
    "username": "Fenixs_TGK",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "8013711605": {
    "id": 8013711605,
@@ -59,7 +119,17 @@
    "username": "m1ko7000",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "8326289867": {
    "id": 8326289867,
@@ -67,7 +137,17 @@
    "username": "",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "8367987044": {
    "id": 8367987044,
@@ -75,7 +155,17 @@
    "username": "",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "8424202147": {
    "id": 8424202147,
@@ -83,7 +173,17 @@
    "username": "Dyrov_ka",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   },
   "8696690014": {
    "id": 8696690014,
@@ -91,7 +191,17 @@
    "username": "CLOWNYX_67",
    "team": null,
    "pastTeams": [],
-   "stats": {}
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "lastPrize": null,
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
   }
  },
  "tournaments": [
@@ -112,5 +222,52 @@
     8696690014
    ]
   }
- ]
+ ],
+ "teams": [
+  {
+   "id": 1,
+   "name": "Phoenix Rise",
+   "game": "standoff2",
+   "captain": 5708649139,
+   "members": [
+    5708649139
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Force GT-T",
+   "game": "standoff2",
+   "captain": 5524803078,
+   "members": [
+    5524803078,
+    8696690014,
+    7928643065
+   ]
+  }
+ ],
+ "meta": {
+  "bot": "TurikDataBot",
+  "minWithdraw": 200,
+  "roulette": {
+   "hours": 24,
+   "prizes": [
+    {
+     "type": "rub",
+     "amount": 1
+    },
+    {
+     "type": "stars",
+     "amount": 1
+    },
+    {
+     "type": "stars",
+     "amount": 2
+    },
+    {
+     "type": "gold",
+     "amount": 4
+    }
+   ]
+  }
+ }
 }
