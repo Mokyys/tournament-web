@@ -55,11 +55,14 @@
    "stats": {},
    "verified": false,
    "admin": false,
-   "lastSpin": 0,
-   "lastPrize": null,
+   "lastSpin": 1797139337,
+   "lastPrize": {
+    "type": "stars",
+    "amount": 1
+   },
    "bal": {
     "rub": 0,
-    "stars": 0,
+    "stars": 1,
     "gold": 0
    },
    "friends": []
