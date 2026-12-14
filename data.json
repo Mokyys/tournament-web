@@ -10,6 +10,7 @@
    "verified": true,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [
     {
@@ -53,6 +54,7 @@
    "verified": true,
    "admin": false,
    "lastSpin": 1797132567,
+   "orders": [],
    "lastPrize": {
     "type": "rub",
     "amount": 1
@@ -90,6 +92,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -109,6 +112,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 1797139337,
+   "orders": [],
    "lastPrize": {
     "type": "stars",
     "amount": 1
@@ -136,6 +140,7 @@
    "verified": true,
    "admin": true,
    "lastSpin": 1797132544,
+   "orders": [],
    "lastPrize": {
     "type": "rub",
     "amount": 1
@@ -185,6 +190,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 1797177927,
+   "orders": [],
    "lastPrize": {
     "type": "rub",
     "amount": 1
@@ -207,6 +213,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -226,6 +233,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -245,6 +253,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -264,6 +273,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -283,6 +293,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -302,6 +313,7 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
+   "orders": [],
    "lastPrize": null,
    "gifts": [],
    "bal": {
@@ -362,6 +374,19 @@
    "algorithm_gold": "Algorithm Cup (Gold)",
    "algorithm_silver": "Algorithm Cup (Silver)",
    "plush_pepe": "Plush Pepe"
+  },
+  "stats": {
+   "buy": {
+    "n": 0,
+    "rub": 0,
+    "gold": 0,
+    "pending": 0
+   },
+   "wd": {
+    "n": 0,
+    "gold": 0,
+    "pending": 0
+   }
   },
   "relay": "drf835cdde32001dea3fee7809",
   "relayUrl": "https://ntfy.sh",
