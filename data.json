@@ -148,6 +148,13 @@
      "rub": 100.0,
      "s": "paid",
      "ts": 1797283397
+    },
+    {
+     "t": "wd",
+     "id": 1,
+     "gold": 111.11,
+     "s": "pending",
+     "ts": 1797283413
     }
    ],
    "lastPrize": {
@@ -183,7 +190,7 @@
    "bal": {
     "rub": 1,
     "stars": 1250,
-    "gold": 111.11
+    "gold": 0
    },
    "friends": [
     5314619217
@@ -394,7 +401,7 @@
    "wd": {
     "n": 0,
     "gold": 0,
-    "pending": 0
+    "pending": 1
    }
   },
   "relay": "drf835cdde32001dea3fee7809",
