@@ -140,7 +140,16 @@
    "verified": true,
    "admin": true,
    "lastSpin": 1797132544,
-   "orders": [],
+   "orders": [
+    {
+     "t": "buy",
+     "id": 1,
+     "gold": 111.11,
+     "rub": 100.0,
+     "s": "pending",
+     "ts": 1797283397
+    }
+   ],
    "lastPrize": {
     "type": "rub",
     "amount": 1
@@ -380,7 +389,7 @@
     "n": 0,
     "rub": 0,
     "gold": 0,
-    "pending": 0
+    "pending": 1
    },
    "wd": {
     "n": 0,
