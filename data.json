@@ -91,12 +91,15 @@
    "stats": {},
    "verified": false,
    "admin": false,
-   "lastSpin": 0,
+   "lastSpin": 1797306726,
    "orders": [],
-   "lastPrize": null,
+   "lastPrize": {
+    "type": "rub",
+    "amount": 1
+   },
    "gifts": [],
    "bal": {
-    "rub": 0,
+    "rub": 1,
     "stars": 0,
     "gold": 0
    },
