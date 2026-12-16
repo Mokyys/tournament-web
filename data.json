@@ -484,7 +484,7 @@
    "fee": 35,
    "prize": "500",
    "slots": 20,
-   "status": "open",
+   "status": "live",
    "format": "5v5",
    "players": [
     1625589807,
