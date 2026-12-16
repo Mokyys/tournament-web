@@ -342,7 +342,7 @@
    "id": 8333824630,
    "name": "Олександр",
    "username": "molti1k",
-   "team": null,
+   "team": "VTR|YNB",
    "pastTeams": [],
    "stats": {},
    "verified": false,
@@ -486,7 +486,9 @@
    "name": "VTR|YNB",
    "game": "standoff2",
    "captain": 8333824630,
-   "members": []
+   "members": [
+    8333824630
+   ]
   }
  ],
  "meta": {
