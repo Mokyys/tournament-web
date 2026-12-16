@@ -316,7 +316,12 @@
    "username": "DIMAS_20276",
    "team": null,
    "pastTeams": [],
-   "stats": {},
+   "stats": {
+    "standoff2": {
+     "level": 3,
+     "elo": null
+    }
+   },
    "verified": true,
    "admin": false,
    "lastSpin": 0,
