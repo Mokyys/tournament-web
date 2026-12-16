@@ -133,18 +133,18 @@
    "stats": {},
    "verified": false,
    "admin": false,
-   "lastSpin": 1797306726,
+   "lastSpin": 1797431743,
    "ban": null,
    "bl": null,
    "orders": [],
    "lastPrize": {
-    "type": "rub",
-    "amount": 1
+    "type": "stars",
+    "amount": 2
    },
    "gifts": [],
    "bal": {
     "rub": 1,
-    "stars": 0,
+    "stars": 2,
     "gold": 0
    },
    "friends": []
