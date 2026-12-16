@@ -390,8 +390,13 @@
    "id": 8333824630,
    "name": "Олександр",
    "username": "molti1k",
-   "team": "VTR|YNB",
-   "pastTeams": [],
+   "team": null,
+   "pastTeams": [
+    {
+     "name": "VTR|YNB",
+     "period": "2026"
+    }
+   ],
    "stats": {},
    "verified": false,
    "admin": false,
@@ -518,17 +523,7 @@
    ]
   }
  ],
- "teams": [
-  {
-   "id": 3,
-   "name": "VTR|YNB",
-   "game": "standoff2",
-   "captain": 8333824630,
-   "members": [
-    8333824630
-   ]
-  }
- ],
+ "teams": [],
  "meta": {
   "bot": "TurikDataBot",
   "minWithdraw": 200,
