@@ -498,15 +498,6 @@
  ],
  "teams": [
   {
-   "id": 1,
-   "name": "Phoenix Rise",
-   "game": "standoff2",
-   "captain": 5708649139,
-   "members": [
-    5708649139
-   ]
-  },
-  {
    "id": 2,
    "name": "Force GT-T",
    "game": "standoff2",
