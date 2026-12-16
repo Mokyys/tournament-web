@@ -286,7 +286,11 @@
    "verified": false,
    "admin": false,
    "lastSpin": 0,
-   "ban": null,
+   "ban": {
+    "reason": "выход + афк турнир",
+    "until": 1883662836,
+    "by": "@DataReaper_ru"
+   },
    "bl": null,
    "orders": [],
    "lastPrize": null,
