@@ -128,8 +128,13 @@
    "id": 5524803078,
    "name": "Alex GxRxNT",
    "username": "GxRxNT",
-   "team": "Force GT-T",
-   "pastTeams": [],
+   "team": null,
+   "pastTeams": [
+    {
+     "name": "Force GT-T",
+     "period": "2026"
+    }
+   ],
    "stats": {},
    "verified": false,
    "admin": false,
@@ -514,18 +519,6 @@
   }
  ],
  "teams": [
-  {
-   "id": 2,
-   "name": "Force GT-T",
-   "game": "standoff2",
-   "captain": 5524803078,
-   "members": [
-    5524803078,
-    8696690014,
-    7928643065,
-    5524803078
-   ]
-  },
   {
    "id": 3,
    "name": "VTR|YNB",
