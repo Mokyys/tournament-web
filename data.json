@@ -1,5 +1,25 @@
 {
  "users": {
+  "1625589807": {
+   "id": 1625589807,
+   "name": "ℬ𝑒𝓈𝓉 𝑜𝒻 𝓉𝒽𝑒 𝓌𝑜𝓇𝓈𝓉 (𝟾𝟶+) ℛℰ𝒱",
+   "username": "Ken4ik229",
+   "team": null,
+   "pastTeams": [],
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "orders": [],
+   "lastPrize": null,
+   "gifts": [],
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
+  },
   "5260631209": {
    "id": 5260631209,
    "name": "sleepy Gurmanov",
