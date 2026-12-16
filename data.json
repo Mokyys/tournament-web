@@ -160,7 +160,11 @@
    "admin": false,
    "lastSpin": 1797139337,
    "ban": null,
-   "bl": null,
+   "bl": {
+    "reason": "Лив + рассыл фейк инфы",
+    "until": null,
+    "by": "@DataReaper_ru"
+   },
    "orders": [],
    "lastPrize": {
     "type": "stars",
