@@ -73,7 +73,7 @@
    },
    "verified": true,
    "admin": false,
-   "lastSpin": 1797320746,
+   "lastSpin": 1797416756,
    "orders": [
     {
      "t": "buy",
@@ -86,7 +86,7 @@
    ],
    "lastPrize": {
     "type": "stars",
-    "amount": 1
+    "amount": 2
    },
    "gifts": [
     {
@@ -104,7 +104,7 @@
    ],
    "bal": {
     "rub": 1,
-    "stars": 251,
+    "stars": 253,
     "gold": 0
    },
    "friends": [
