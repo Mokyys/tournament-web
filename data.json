@@ -282,6 +282,26 @@
    },
    "friends": []
   },
+  "8333824630": {
+   "id": 8333824630,
+   "name": "Олександр",
+   "username": "molti1k",
+   "team": null,
+   "pastTeams": [],
+   "stats": {},
+   "verified": false,
+   "admin": false,
+   "lastSpin": 0,
+   "orders": [],
+   "lastPrize": null,
+   "gifts": [],
+   "bal": {
+    "rub": 0,
+    "stars": 0,
+    "gold": 0
+   },
+   "friends": []
+  },
   "8367987044": {
    "id": 8367987044,
    "name": "ААА",
