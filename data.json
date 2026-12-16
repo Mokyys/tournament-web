@@ -87,7 +87,7 @@
      "t": "wd",
      "id": 2,
      "gold": 1,
-     "s": "pending",
+     "s": "paid",
      "ts": 1797418151
     }
    ],
@@ -459,9 +459,9 @@
     "pending": 0
    },
    "wd": {
-    "n": 1,
-    "gold": 111.11,
-    "pending": 1
+    "n": 2,
+    "gold": 112.11,
+    "pending": 0
    }
   },
   "relay": "drf835cdde32001dea3fee7809",
