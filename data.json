@@ -375,7 +375,11 @@
    "admin": false,
    "lastSpin": 0,
    "ban": null,
-   "bl": null,
+   "bl": {
+    "reason": "Лив",
+    "until": null,
+    "by": "@DataReaper_ru"
+   },
    "orders": [],
    "lastPrize": null,
    "gifts": [],
